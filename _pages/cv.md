@@ -1,5 +1,6 @@
 ---
-layout: cv
+layout: archive
+author_profile: true
 title: "Curriculum Vitae"
 permalink: /cv/
 ---

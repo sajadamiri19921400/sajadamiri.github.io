@@ -1,21 +1,26 @@
 ---
-layout: page
-title: "About"
-permalink: /about/
+title: "About Me"
+permalink: /
+author_profile: true
+redirect_from:
+  - /about/
+  - /about.html
 ---
-## About Me
 
 I am **Dr. Sajad Amiri**, a medical doctor and researcher with a passion for **artificial intelligence**, **radiomics**, and **medical imaging**. After earning my MD from the Tehran University of Medical Sciences in 2020, I have pursued research and professional experiences at the intersection of radiology, oncology, and computer science.
 
 ### Contact
 
-- 📧 Email: [sajadamiri19921400@gmail.com](mailto:sajadamiri19921400@gmail.com)
-- 📞 Phone: +98 913 196 1973
-- 🔗 [LinkedIn](https://www.linkedin.com/in/sajad-amiri-109013228/)
+- 📧 Email: [sajad.amiri.md@gmail.com](mailto:sajad.amiri.md@gmail.com)
+- 📞 Phone: +98 913 196 1973
+- 🔗 [LinkedIn](https://www.linkedin.com/in/dr-sajad-amiri-md)
 - 💻 [GitHub](https://github.com/sajadamiri19921400)
-- 🎥 [YouTube Channel](https://youtube.com/@sajadamiri)
-- 📚 [Google Scholar](https://scholar.google.com/citations?user=SAJADAMIRI)
-- 🌐 [3D Slicer Community](https://discourse.slicer.org/u/sajadamiri)
+- 🎥 [YouTube Channel](https://www.youtube.com/@sajadamiri8797)
+- 📚 [Google Scholar](https://scholar.google.com/citations?user=nssqTUEAAAAJ)
+- 🆔 [ORCID 0009-0000-7600-564X](https://orcid.org/0009-0000-7600-564X)
+- 🌐 [Personal page (Wix)](https://sajadamiri19921400.wixsite.com/1tedbysky)
+- 🧩 [3D Slicer Community](https://discourse.slicer.org/u/sajadamiri)
+- 📄 [Download my CV (PDF)]({{ '/files/Sajad_Amiri_Resume.pdf' | relative_url }})
 
 ### Education
 
